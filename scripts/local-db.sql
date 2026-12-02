@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS daymark_notes (
+  id TEXT PRIMARY KEY NOT NULL,
+  date_key TEXT NOT NULL,
+  payload TEXT NOT NULL,
+  version INTEGER DEFAULT 1 NOT NULL,
+  deleted INTEGER DEFAULT 0 NOT NULL,
+  updated_at INTEGER NOT NULL
+);
