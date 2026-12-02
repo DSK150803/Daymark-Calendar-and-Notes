@@ -27,17 +27,15 @@ npx tsc --noEmit
 
 The editor is in `app/desk/index.html`, the notes API is in `app/api/notes/route.ts`, and the database schema is in `drizzle/0000_strange_reaper.sql`.
 
-## Put it on GitHub
+## GitHub repository
 
-The folder is already initialized as a local Git repository. If Git has not been configured on your computer, set your author identity, then commit and push:
+The code is in the [Daymark Calendar and Notes GitHub repository](https://github.com/DSK150803/Daymark-Calendar-and-Notes) on the `main` branch. To publish future code changes, run these commands in this folder:
 
 ```powershell
-git config user.name "Your Name"
-git config user.email "you@example.com"
 git add .
-git commit -m "Add open Daymark app"
-git remote add origin https://github.com/YOUR-ACCOUNT/YOUR-REPOSITORY.git
-git push -u origin main
+git status
+git commit -m "Update Daymark Calendar and Notes"
+git push
 ```
 
-Create the GitHub repository first and replace the example remote URL. This repository contains code only. The local database, live Site notes, dependencies, and build output are excluded from Git.
+This repository contains code only. The local database, live Site notes, dependencies, and build output are excluded from Git.
